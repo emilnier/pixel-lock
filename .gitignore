@@ -1,0 +1,21 @@
+# Release binaries and local build products
+*.exe
+*.pdb
+*.user
+*.suo
+.vs/
+bin/
+obj/
+
+# Only test sources, the runner and fixtures belong in work.
+/work/*
+!/work/*.cs
+!/work/check.ps1
+!/work/fixtures/
+
+.env
+.env.*
+*.pfx
+*.key
+Thumbs.db
+Desktop.ini
